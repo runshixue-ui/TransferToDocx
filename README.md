@@ -1,3 +1,6 @@
+![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 # TransferToDocx
 Convert screenshots/images/PDFs to **LaTeX** via GPT, then export **Word (.docx)** with Pandoc.
 
